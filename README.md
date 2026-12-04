@@ -1,23 +1,13 @@
 <p align="center">
-  <img src="./assets/banner.svg" alt="Valentins Jermakovs: backend developer. Python, JavaScript, FastAPI, PostgreSQL, Redis, Linux, Docker, local LLMs." width="100%">
+  <img src="./assets/banner.svg" alt="Profile banner" width="100%">
 </p>
 
-# Valentins Jermakovs
+# Hello
 
-Self-taught developer. I build backend systems and APIs, and I run them on infrastructure I host myself.
-
-## Focus
-
-- Design and build backend systems and APIs.
-- Secure access with JWT and role-based access control (RBAC).
-- Run language models locally.
-
+I'm just a person who enjoys astronomy and programming. Here I occasionally share things I make for fun.
 
 ## Interests
 
-- Backend architecture
+- Astronomy and everything related to space
+- Programming
 - Open source
-
-## Contact
-
-GitHub: [@Valentins-Jermakovs](https://github.com/Valentins-Jermakovs)
